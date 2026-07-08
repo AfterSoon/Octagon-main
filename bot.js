@@ -2,7 +2,7 @@ const TelegramBot = require('node-telegram-bot-api').default;
 const mysql = require('mysql2');
 const crypto = require('crypto');
 
-const token = '8700279309:AAERpbQrY_BEP-LHQuFkGKaZVe--GNSSWTY';
+const token = 'TOKEN HERE';
 
 const bot = new TelegramBot(token, { polling: true });
 
