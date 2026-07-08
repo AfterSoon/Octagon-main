@@ -1,0 +1,12 @@
+{
+  "name": "it-buddy-bot",
+  "version": "1.0.0",
+  "description": "IT Buddy - бот-помощник для новичков в IT",
+  "main": "bot.js",
+  "author": "Sokorev Vladimir",
+  "license": "ISC",
+  "dependencies": {
+    "mysql2": "^3.6.0",
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
